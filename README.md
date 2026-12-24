@@ -21,7 +21,40 @@ I'm a second-year Computer Science and Engineering student at **Maharana Pratap 
 
 <img src="flow.svg" width="100%" alt="Request flow from client to database">
 
-<p align="center"><a href="PROJECTS.md"><img src="to-projects.svg" width="400" alt="Explore my projects"></a></p>
+## Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://mpgihostelpass.up.railway.app"><img src="p-hostel.svg" width="100%" alt="Hostel Pass Management"></a>
+      <br>Online hostel pass approvals with QR verification. <a href="https://mpgihostelpass.up.railway.app">Live</a>
+    </td>
+    <td width="50%">
+      <a href="https://mpginovoak.in"><img src="p-novoak.svg" width="100%" alt="NOVOAK"></a>
+      <br>College event website. <a href="https://mpginovoak.in">Live</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://lufresher.netlify.app"><img src="p-rampage.svg" width="100%" alt="RAMPAGE Fresher Night"></a>
+      <br>Event registration with a unique QR per student. <a href="https://lufresher.netlify.app">Live</a>
+    </td>
+    <td width="50%">
+      <a href="https://mineguard1.netlify.app"><img src="p-mine.svg" width="100%" alt="AI Mine Guard"></a>
+      <br>Interface design for mine safety alerts. <a href="https://mineguard1.netlify.app">Live</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="p-molbhav.svg" width="100%" alt="Mol-Bhav">
+      <br>Web platform built as separate microservices.
+    </td>
+    <td width="50%">
+      <img src="p-route.svg" width="100%" alt="SmartRoute AI">
+      <br>Bus route and public transport journey planner.
+    </td>
+  </tr>
+</table>
 
 <img src="divider.svg" width="100%" alt="">
 
