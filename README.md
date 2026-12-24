@@ -115,7 +115,7 @@ I'm a second-year Computer Science and Engineering student at **Maharana Pratap 
 - **Open-source Contributor,** GirlScript Summer of Code (Apr 2026 to present)
 - **Campus Student Partner,** Internshala (May 2026 to present)
 - **Campus Ambassador,** IIT Bombay Techfest and IIT Kanpur Techkriti
-- Solved 80+ DSA problems on LeetCode
+- Solved 100+ DSA problems on LeetCode
 - Google Analytics certification
 
 <img src="divider.svg" width="100%" alt="">
